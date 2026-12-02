@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/07CountingDifferentKindsCharacters` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppCountingDifferentKindsCharacters`](https://github.com/YuZhangWang/CppCountingDifferentKindsCharacters) |
-| 配套博客 | [Counting Different Kinds Characters](https://yuzhang.wang/project-cpp-counting-different-kinds-characters/) |
+| 配套博客 | [Counting Different Kinds Characters](https://yuzhang.wang/186-cpp-counting-different-kinds-characters/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[Counting Different Kinds Characters](https://yuzhang.wang/project-cpp-counting-different-kinds-characters/)
+- 博客文章：[Counting Different Kinds Characters](https://yuzhang.wang/186-cpp-counting-different-kinds-characters/)
 - GitHub 仓库：[CppCountingDifferentKindsCharacters](https://github.com/YuZhangWang/CppCountingDifferentKindsCharacters)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
